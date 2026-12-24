@@ -152,7 +152,7 @@ jobs:
       - name: Análise estática e de segurança
         # Fica desligada até o segredo SONAR_TOKEN ser cadastrado no repositório.
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@59202af334b4ba7b5db01b701b8e79f8b3bef0f4 # v8.5.0
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
 
   implantacao:
     name: Implantação
@@ -178,7 +178,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Login no Azure
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
